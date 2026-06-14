@@ -1,10 +1,12 @@
 # Weather Web
 
-Technology
+⚙️ Technology
+
 1. HTML
 2. CSS
 3. JavaScript
 4. Bootstrap
 
-Asset
+📁 Asset
+
 1. api openweathermap
